@@ -449,3 +449,5 @@ nav li:nth-child(3) a{
 
 
 }
+*{box-sizing:border-box}header,.plant-section{margin-inline:auto}img{max-width:100%;height:auto}.demo-note{margin:1rem auto;padding:.8rem 1rem;max-width:1100px;background:#fff5e7;color:#70440b;border-radius:8px;text-align:center;font:inherit}.placeholder-link{color:#777}.click-button,.Subscribe-button{cursor:pointer}#newsletter-status{color:white;font-weight:600;margin-top:12px;text-align:center}a:focus-visible,button:focus-visible{outline:3px solid #28578c;outline-offset:3px}
+@media(min-width:577px) and (max-width:900px){.Plants-parent{grid-template-columns:repeat(2,minmax(0,1fr))}.love-parent{flex-wrap:wrap}.love-img{width:100%}.Badge{display:none}.footer{flex-wrap:wrap}.first-column{width:100%}.Deals-parent{grid-template-columns:repeat(2,minmax(0,1fr))}.item-3{grid-column:1/-1;grid-row:auto}}
