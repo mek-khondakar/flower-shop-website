@@ -2,7 +2,7 @@
 
 A coursework storefront design for flowers and plants, with a product catalog, offers and a newsletter section.
 
-[GitHub Pages](https://mek-khondakar.github.io/second-asignment/)
+[GitHub Pages](https://mek-khondakar.github.io/flower-shop-website/)
 
 ## Desktop preview
 
