@@ -4,6 +4,12 @@ A coursework storefront design for flowers and plants, with a product catalog, o
 
 [GitHub Pages](https://mek-khondakar.github.io/second-asignment/)
 
+## Desktop preview
+
+![Desktop screenshot of the live flower shop](docs/desktop-preview.jpg)
+
+*Captured from the live site in a desktop browser.*
+
 ## Features
 - Responsive product grid and promotional sections
 - Working demo cart total and shopping navigation
